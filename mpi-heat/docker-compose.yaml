@@ -1,0 +1,8 @@
+services:
+  ubuntu_container:
+    container_name: my-ubuntu
+    image: ubuntu:latest
+    tty: true
+    working_dir: /src-data
+    volumes:
+      - ./:/src-data
