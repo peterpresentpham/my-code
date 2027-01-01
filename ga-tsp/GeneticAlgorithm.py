@@ -201,8 +201,8 @@ def create_new_generation(previous_generation: list[Chromosome], matrix: list[li
         if random.random() < CROSSOVER_RATE:
             child_1, child_2 = crossover_mix(parent_1, parent_2)
         else:
-            child_1 = parent_1.chromosome
-            child_2 = parent_2.chromosome
+            child_1 = parent_1.chromosome.copy()
+            child_2 = parent_2.chromosome.copy()
 
         if random.random() < MUTATION_RATE:
             child_1 = mutation(child_1)

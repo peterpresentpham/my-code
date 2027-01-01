@@ -1,15 +1,10 @@
-Debug/
-.vs/
-out/
-Source.cpp
-*/.Ds_Store
-.Ds_Store
+.DS_Store
+.idea/
 
-.fake
 *.out
+*.exe
 result*.txt
+output.txt
 
-*/venv/
-*/.idea/
-*/__pycache__/
-*/node_modules
+venv/
+__pycache__/
